@@ -1,0 +1,6 @@
+{
+  "name": "HairGrowth Analytics AI",
+  "description": "AI-powered marketing analytics, patient lead CRM, and revenue intelligence platform for hair transplant clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
